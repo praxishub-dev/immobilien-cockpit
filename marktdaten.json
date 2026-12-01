@@ -1,8 +1,1 @@
-{
-  "stand": "2026-11-01",
-  "bundesweit": {
-    "trend_pa": 1.9,
-    "quelle": "vdp-Immobilienpreisindex Q2/2026: Wohnimmobilien +1,9 % ggü. Vorjahr (vdpResearch, veröff. 10.08.2026; ETW +2,6 %, MFH +1,6 %). Prognose Dr. Klein (10/2026): 2026 insgesamt ca. +3 %, zuletzt eher Seitwärtsbewegung. Bauzins 10 J. eff. ca. 4,2 % (Dr. Klein Topzins 4,18 %, Stand 01.11.2026; Interhyp 4,15-4,5 %)."
-  },
-  "hinweis": "Angebotspreise regional uneinheitlich: Bückeburg Wohnungen +6,5 %, Häuser +3,1 % ggü. Vorjahr (immoreport.de, 11/2026); Bad Oeynhausen Wohnungen -6,5 %, Häuser +4,2 % (immoreport.de, 09/2026); Lingen (Ems) Wohnungen +2,3 %, Häuser +5,7 % (immoportal.com, 11/2026). Automatisches Update alle 2 Tage."
-}
+{"stand":"2026-12-01","bundesweit":{"trend_pa":1.0,"quelle":"vdp-Immobilienpreisindex Q3/2026: Wohnimmobilien +1,0 % ggü. Vorjahr (-0,1 % ggü. Vorquartal), Neuvertragsmieten +3,5 %. Bauzins 10 J. ca. 3,9-4,2 % eff. (Dr. Klein/Interhyp, Stand 01.12.2026); Dr. Klein erwartet bis Jahresende stabile bis leicht steigende Zinsen im Korridor 4,0-4,5 %."},"hinweis":"Regional uneinheitlich: Bückeburg Wohnungen +2,3 % auf ca. 2.090 €/m², Häuser leicht rückläufig (immowelt, 10/2026); Bad Oeynhausen Angebotspreise ca. -2,2 % (Wohnungen ca. 2.460 €/m²), Lingen Häuser +4,2 %, Wohnungen deutlich schwächer (ImmoReport, 12/2026). Angebotspreise kleiner Städte schwanken stark und sind nur Richtwerte. Automatisches Update alle 2 Tage."}
